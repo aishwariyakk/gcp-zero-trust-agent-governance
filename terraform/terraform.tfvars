@@ -1,0 +1,17 @@
+project_id                         = "<PROJECT_ID>"
+project_number                     = "<PROJECT_NUMBER>"
+region                             = "us-central1"
+organization_id                    = "<ORGANIZATION_ID>"
+enable_iap_enforcement             = true
+agent_gateway_name                 = "gateway-egress"
+artifact_registry_repo             = "agent-repo"
+vpc_network_name                   = "governed-agent-vpc"
+subnet_name                        = "agent-private-subnet"
+network_attachment_name            = "gateway-egress-na"
+enable_model_armor                 = false
+model_armor_request_template_id    = "agw-request-template"
+model_armor_response_template_id   = "agw-response-template"
+model_armor_inspect_template_id    = "agw-ssn-inspect-template"
+model_armor_deidentify_template_id = "agw-ssn-redaction-template"
+enable_vertex_ai_integration       = true
+vertex_ai_inspect_only             = false

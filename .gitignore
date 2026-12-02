@@ -1,0 +1,60 @@
+# Terraform artifacts & state files
+.terraform/
+**/.terraform/
+*.tfstate
+*.tfstate.*
+*.tfstate.backup
+crash.log
+crash.*.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+.terraformrc
+terraform.rc
+
+# Environment & credentials
+.env
+.env.*
+**/.env
+*.pem
+*.key
+service-account*.json
+
+# Python bytecode & virtual environments
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+**/.pytest_cache/
+.venv/
+venv/
+ENV/
+*.egg-info/
+dist/
+build/
+
+# IDE & OS artifacts
+.DS_Store
+.vscode/
+.idea/
+*.swp
+
+# Cloud Shell / Workspace environment dotfiles
+/.agents/
+/.bash_history
+/.bash_logout
+/.bashrc
+/.cache/
+/.config/
+/.docker/
+/.gemini/
+/.local/
+/.npm/
+/.profile
+/.rustup/
+/.sudo_as_admin_successful
+/.terraform.d/
+/.wget-hsts
+/README-cloudshell.txt
